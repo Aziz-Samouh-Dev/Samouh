@@ -20,7 +20,7 @@ export const Hero: React.FC<HeroProps> = ({ onViewWork }) => {
   if (!mounted) return null;
 
   return (
-    <div className="relative min-h-screen flex items-center justify-center pt-32 pb-12 md:pt-20 overflow-hidden">
+    <div className="relative min-h-screen flex items-center justify-center pt-32 pb-12 md:pt-20 ">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 w-full relative">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
 
