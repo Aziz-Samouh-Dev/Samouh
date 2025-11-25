@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { SKILLS, PERSONAL_INFO } from '../constants';
 import { Section } from './ui/Section';
-import { Download, FileText, ArrowRight } from 'lucide-react';
+import { FileText, ArrowRight } from 'lucide-react';
 
 // Helper for spotlight effect
 const SpotlightCard = ({ children, className = "", delay = 0 }: { children: React.ReactNode, className?: string, delay?: number }) => {
