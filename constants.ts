@@ -21,7 +21,7 @@ export const PERSONAL_INFO = {
   whatsapp: "https://wa.me/212611839811",
   telegram: "https://t.me/azizsamouh",
   about: "I am Aziz Samouh, a 25-year-old Full Stack Developer specializing in modern web development. I thrive in team environments and am passionate about creating performant, user-centric applications using Laravel, React, and Tailwind CSS.",
-  resume: "#"
+  resume: "./cv.pdf"
 };
 
 export const EXPERIENCE: ExperienceItem[] = [
